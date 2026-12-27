@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mal3ab-eg.github.io/sitemap.xml
